@@ -1,0 +1,64 @@
+/**
+ * Copy dictionaries of the dsh-personalization settings section (zh/en).
+ */
+export declare const zh: {
+    readonly nav: "个性化";
+    readonly title: "自定义背景";
+    readonly default: "默认";
+    readonly aurora: "极光动态";
+    readonly image: "自定义图片";
+    readonly upload: "上传图片…";
+    readonly video: "自定义视频";
+    readonly uploadVideo: "上传视频…";
+    readonly imgGalleryLabel: "图片";
+    readonly videoGalleryLabel: "视频";
+    readonly opacity: "媒体不透明度";
+    readonly glass: "液态玻璃";
+    readonly glassOn: "开启液态玻璃";
+    readonly glassOff: "关闭液态玻璃";
+    readonly glassReset: "恢复默认";
+    readonly glassBlur: "模糊";
+    readonly glassSat: "饱和度";
+    readonly glassOpacity: "不透明度";
+    readonly glassDispersion: "色散";
+    readonly notImage: "请选择有效的图片文件。";
+    readonly notVideo: "请选择有效的视频文件（MP4/WebM）。";
+    readonly tooLarge: "图片处理后的体积过大，无法保存，请换一张小一点的图片。";
+    readonly videoTooLarge: "视频文件过大，无法保存，请选择 200MB 以内的视频。";
+    readonly storageFull: "浏览器本地数据库不可用，无法保存背景图片。";
+    readonly galleryFull: "最多保存 30 张背景图，请先删除部分图片。";
+    readonly videoGalleryFull: "最多保存 10 个视频，请先删除部分视频。";
+    readonly removeTitle: "删除该图片";
+    readonly removeVideoTitle: "删除该视频";
+};
+export declare const en: {
+    readonly nav: "Personalization";
+    readonly title: "Custom background";
+    readonly default: "Default";
+    readonly aurora: "Aurora";
+    readonly image: "Custom image";
+    readonly upload: "Upload image…";
+    readonly video: "Custom video";
+    readonly uploadVideo: "Upload video…";
+    readonly imgGalleryLabel: "Images";
+    readonly videoGalleryLabel: "Videos";
+    readonly opacity: "Media opacity";
+    readonly glass: "Liquid glass";
+    readonly glassOn: "Enable liquid glass";
+    readonly glassOff: "Disable liquid glass";
+    readonly glassReset: "Reset";
+    readonly glassBlur: "Blur";
+    readonly glassSat: "Saturation";
+    readonly glassOpacity: "Opacity";
+    readonly glassDispersion: "Dispersion";
+    readonly notImage: "Please choose a valid image file.";
+    readonly notVideo: "Please choose a valid video file (MP4/WebM).";
+    readonly tooLarge: "The processed image is too large to save; try a smaller image.";
+    readonly videoTooLarge: "The video is too large to save; choose one under 200MB.";
+    readonly storageFull: "The browser's local database is unavailable; the background image could not be saved.";
+    readonly galleryFull: "Up to 30 background images can be stored; remove some first.";
+    readonly videoGalleryFull: "Up to 10 videos can be stored; remove some first.";
+    readonly removeTitle: "Remove this image";
+    readonly removeVideoTitle: "Remove this video";
+};
+export type PersonalizationKey = keyof typeof zh;
